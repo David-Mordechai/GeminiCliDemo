@@ -35,9 +35,9 @@ This file serves as the local "memory" for the Gemini agent. It tracks the proje
     - [x] Verify clean build <!-- id: 15 -->
 - [x] **Phase 6: Documentation**
     - [x] Update README.md with project details <!-- id: 16 -->
-- [ ] **Phase 7: Version Control**
-    - [ ] Initialize Git repository <!-- id: 17 -->
-    - [ ] Create initial commit <!-- id: 18 -->
+- [x] **Phase 7: Version Control**
+    - [x] Initialize Git repository <!-- id: 17 -->
+    - [x] Create initial commit <!-- id: 18 -->
 
 ## Notes
 - Using `vite-plugin-vuetify` for automatic treeshaking and component loading.
